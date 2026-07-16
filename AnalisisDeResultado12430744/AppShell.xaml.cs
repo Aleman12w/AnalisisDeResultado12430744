@@ -1,0 +1,10 @@
+﻿namespace AnalisisDeResultado12430744
+{
+    public partial class AppShell : Shell
+    {
+        public AppShell()
+        {
+            InitializeComponent();
+        }
+    }
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AnalisisDeResultado12430744.AbsoluteLayout"
+             Title="AbsoluteLayout">
+    <AbsoluteLayout Padding="20">
+
+        <Image Source="tigre.jpg"
+               Margin="10"
+               AbsoluteLayout.LayoutBounds="0.5, 0.05, 120, 120"
+               AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <Label Text="Bienvenido a MAUI"
+               FontSize="20"
+               HorizontalTextAlignment="Center"
+               AbsoluteLayout.LayoutBounds="0.5, 0.30, 250, 40"
+               AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <Button Text="Botón 1"
+                
+                AbsoluteLayout.LayoutBounds="0.5, 0.50, 200, 50"
+                AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <Button Text="Botón 2"
+                
+                AbsoluteLayout.LayoutBounds="0.5, 0.70, 200, 50"
+                AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <Button Text="Botón 3"
+                
+                AbsoluteLayout.LayoutBounds="0.5, 0.90, 200, 50"
+                AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+    </AbsoluteLayout>
+</ContentPage>
